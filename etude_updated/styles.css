@@ -189,3 +189,12 @@ h1,h2,h3,.drawer a,.footer-logo{letter-spacing:-.045em}
 .gallery-carousel-track>button{display:block!important;flex:0 0 auto!important;width:auto!important;min-width:0!important;max-width:100%;grid-column:auto!important;scroll-snap-align:start}
 .gallery-carousel-track>button img{width:auto;height:auto;max-width:min(100%,720px);max-height:min(70vh,620px);object-fit:contain}
 @media(max-width:520px){.gallery-carousel-track{gap:8px!important}.gallery-carousel-track>button img{max-height:70vh}}
+
+/* Desktop: one centered, uncropped image per carousel step. */
+@media(min-width:801px){
+  .gallery.gallery-carousel{display:block!important;position:relative;width:calc(100% - 132px)!important;max-width:100%;min-width:0;margin:22px 0 0 132px;overflow:hidden}
+  .gallery-carousel-track{display:flex!important;align-items:center;position:relative;width:100%!important;height:min(70vh,620px);max-width:100%;min-width:0;gap:0!important;overflow:hidden!important;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none}
+  .gallery-carousel-track>button{display:flex!important;flex:0 0 100%!important;width:100%!important;height:100%!important;min-height:0!important;max-width:100%;grid-column:auto!important;align-items:center;justify-content:center;box-sizing:border-box;overflow:hidden;scroll-snap-align:center;border:0!important;padding:0!important}
+  .gallery-carousel-track>button img{display:block;width:auto!important;height:auto!important;max-width:min(100%,720px)!important;max-height:100%!important;min-height:0!important;object-fit:contain}
+  .gallery-carousel-controls{display:flex!important;width:100%;justify-content:center}
+}
