@@ -183,3 +183,9 @@ h1,h2,h3,.drawer a,.footer-logo{letter-spacing:-.045em}
 .gallery-carousel-controls{display:flex!important;width:100%}
 @media(max-width:800px){.gallery.gallery-carousel{width:calc(100% - 84px)!important;margin-left:84px}}
 @media(max-width:520px){.gallery.gallery-carousel{width:100%!important;margin-left:0}}
+
+/* Carousel slides use each photo’s own width so the next image stays close. */
+.gallery-carousel-track{gap:12px!important}
+.gallery-carousel-track>button{display:block!important;flex:0 0 auto!important;width:auto!important;min-width:0!important;max-width:100%;grid-column:auto!important;scroll-snap-align:start}
+.gallery-carousel-track>button img{width:auto;height:auto;max-width:min(100%,720px);max-height:min(70vh,620px);object-fit:contain}
+@media(max-width:520px){.gallery-carousel-track{gap:8px!important}.gallery-carousel-track>button img{max-height:70vh}}
