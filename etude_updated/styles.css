@@ -161,3 +161,7 @@ h1,h2,h3,.drawer a,.footer-logo{letter-spacing:-.045em}
 @media(max-width:520px){.gallery-carousel-track>button img{max-height:70vh;border-radius:14px}.gallery-carousel-controls{padding-top:10px}}
 
 .gallery-carousel-controls button:disabled{opacity:.35;cursor:default}
+
+/* Keep carousel slides aligned with the viewport and navigation step. */
+.gallery-carousel-track{width:100%;min-width:0;gap:0}
+.gallery-carousel-track>button{box-sizing:border-box;min-width:100%}
