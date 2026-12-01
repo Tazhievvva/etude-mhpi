@@ -1,117 +1,688 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#191919"><title>Пилотный выпуск № 01 — ЭТЮД</title><link rel="stylesheet" href="styles.css"></head><body>
-<header class="site-header"><div class="wrap nav">
-<a class="brand" href="index.html"><img class="brand-logo brand-logo-light" src="assets/logo-black.png" alt="МХПИ"><img class="brand-logo brand-logo-dark" src="assets/logo-white.png" alt="МХПИ"><span class="brand-word">ЭТЮД<i>.</i></span></a>
-<div class="nav-actions"><button class="icon-btn" data-theme-toggle aria-label="Переключить тему">☾</button><button class="icon-btn burger" data-menu-open aria-label="Открыть меню"><span></span><span></span><span></span></button></div>
-</div></header>
-<div class="drawer-scrim"></div><nav class="drawer"><div class="drawer-top">ЭТЮД.<button class="icon-btn" data-menu-close aria-label="Закрыть меню">×</button></div>
-<a href="issues.html">Выпуски <svg class="ui-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="community.html">Сообщество <svg class="ui-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="contacts.html">Контакты <svg class="ui-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="contacts.html#editor">Написать в редакцию <svg class="ui-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a><small>МХПИ · Искусство · Дизайн · Люди</small></nav>
+
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#191919">
+  <title>Пилотный выпуск № 01 — ЭТЮД</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="index.html">
+      <img class="brand-logo brand-logo-light" src="assets/logo-black.png" alt="МХПИ">
+      <img class="brand-logo brand-logo-dark" src="assets/logo-white.png" alt="МХПИ">
+      <span class="brand-word">ЭТЮД<i>.</i></span>
+    </a>
+
+    <div class="nav-actions">
+      <button class="icon-btn" data-theme-toggle aria-label="Переключить тему">☾</button>
+      <button class="icon-btn burger" data-menu-open aria-label="Открыть меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer-scrim"></div>
+<nav class="drawer">
+  <div class="drawer-top">
+    ЭТЮД.
+    <button class="icon-btn" data-menu-close aria-label="Закрыть меню">×</button>
+  </div>
+  <a href="issues.html">Выпуски
+    <svg class="ui-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </a>
+  <a href="community.html">Сообщество
+    <svg class="ui-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </a>
+  <a href="contacts.html">Контакты
+    <svg class="ui-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </a>
+  <a href="contacts.html#editor">Написать в редакцию
+    <svg class="ui-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </a>
+  <small>МХПИ · Искусство · Дизайн · Люди</small>
+</nav>
+
 <main>
-<section class="wrap page-head"><div class="issue-meta"><span>Пилотный выпуск</span><span>№ 01</span><span>2026</span></div><h1>Зарисовки<br>творческой жизни<span class="red">.</span></h1><p>Первый номер «Этюда» — о событиях, людях, выставках и планах, которые объединяют наше сообщество.</p></section>
-<section class="wrap article-feedback-top" aria-label="Оценить выпуск"><div class="reaction-row" data-reactions data-reaction-id="issue01">
-      <button class="reaction" data-vote="up" aria-pressed="false">
-        <span class="reaction-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path class="heart-shape" d="M16 27S3 19.2 3 10.8C3 4.2 11.1 1.4 16 8c4.9-6.6 13-3.8 13 2.8C29 19.2 16 27 16 27Z"/></svg></span>
-        <span>Нравится</span><b data-count="up">0</b>
-      </button>
-      <button class="reaction" data-vote="down" aria-pressed="false">
-        <span class="reaction-icon crack-heart" aria-hidden="true"><svg viewBox="0 0 32 32"><path class="heart-sad" d="M16 27S3 19.2 3 10.8C3 4.2 11.1 1.4 16 8c4.9-6.6 13-3.8 13 2.8C29 19.2 16 27 16 27Z"/></svg></span>
-        <span>Можно лучше</span>
-      </button>
-    </div></section>
-<section class="wrap article-intro"><div><div class="kicker">От редакции</div><h2>Зачем нужен<br>«Этюд»?</h2><p class="lead">Привет! Я Даниэль, секретарь кафедры художественных дисциплин. Вместе с МХПИ мы решили выпустить журнал о студенческой жизни.</p><p>Главная идея «Этюда» — сделать жизнь института и колледжа ближе и понятнее. Здесь можно узнавать о событиях, знакомиться с людьми, делиться впечатлениями и находить возможности для участия. Нам хочется создать дружелюбную атмосферу, в которой учиться, предлагать идеи и просить о помощи становится комфортнее.</p></div><div class="intro-photos"><img src="assets/photo-1.jpg" alt="Студентка на выставке"><img src="assets/photo_10.jpg" alt=""></div></section>
 
-<section class="article-section" id="events"><div class="wrap"><div class="kicker">01 / Хроника</div><h2>События<span class="red">.</span></h2><p class="lead muted">Где мы были, что увидели и что успели создать вместе.</p></div>
-<div class="wrap" style="padding-top:38px">
-<div class="article-heading"><div class="n">01</div><div><h2>Пленэр на матче «Спартака»</h2><span class="event-date">2 сентября 2026</span><p>Когда спорт становится поводом для творчества.</p></div></div><p class="event-copy">Наши студентки делали зарисовки прямо во время матча. А Дарья Баринова не только участвовала в пленэре, но и дала интервью и вышла в прямой эфир. Больше — в нашем Telegram.</p><div class="gallery gallery-carousel" data-gallery="story-1" aria-label="Фотография пленэра на матче"><div class="gallery-carousel-track" data-carousel-track><button class="wide" data-full-image="assets/photo-2.jpg"><img src="assets/photo-2.jpg" alt="Пленэр на стадионе"></button></div><div class="gallery-carousel-controls"><button type="button" data-carousel-prev aria-label="Предыдущие фотографии">‹</button><span data-carousel-count aria-live="polite">1 / 1</span><button type="button" data-carousel-next aria-label="Следующие фотографии">›</button></div></div><div class="event-copy"><a class="text-link" href="https://t.me/mhpi_team/11812" target="_blank" rel="noopener">Читать пост в Telegram <svg class="ui-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
-<div class="article-heading"><div class="n">02</div><div><h2>Большой пленэр в Царицыно</h2><span class="event-date">13 сентября 2026</span><p>День на свежем воздухе, полный зарисовок и общения.</p></div></div><p class="event-copy">Многие наши студенты отправились на совместный пленэр и провели день на свежем воздухе за работой и общением. Руководили поездкой заведующая кафедрой Раушания Исламовна и профессор кафедры Игорь Геннадьевич.</p><div class="gallery gallery-carousel" data-gallery="story-2" aria-label="Фотографии пленэра в Царицыно"><div class="gallery-carousel-track" data-carousel-track><button data-full-image="assets/photo-3.jpg"><img src="assets/photo-3.jpg" alt="Студентка рисует на пленэре"></button><button data-full-image="assets/photo-4.jpg"><img src="assets/photo-4.jpg" alt="Участники пленэра в Царицыно"></button><button class="wide" data-full-image="assets/photo-5.jpg"><img src="assets/photo-5.jpg" alt="Пленэр у пруда"></button></div><div class="gallery-carousel-controls"><button type="button" data-carousel-prev aria-label="Предыдущие фотографии">‹</button><span data-carousel-count aria-live="polite">1 / 3</span><button type="button" data-carousel-next aria-label="Следующие фотографии">›</button></div></div><div class="event-copy"><a class="text-link" href="https://t.me/mhpi_hd/149" target="_blank" rel="noopener">Смотреть пост в Telegram <svg class="ui-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
-<div class="article-heading"><div class="n">03</div><div><h2>Выставка к 95-летию Софьи Губайдулиной</h2><span class="event-date">Октябрь 2026</span><p>Студенческие работы в Казани.</p></div></div><p class="event-copy">Наши студентки приняли участие в выставке, посвящённой 95-летию Софьи Губайдулиной, и представили собственные работы. Выставка прошла в Казани и получила тёплые отзывы посетителей.</p><div class="gallery gallery-carousel" data-gallery="story-3" aria-label="Фотографии выставки">
-<div class="gallery-carousel-track" data-carousel-track>
-<button data-full-image="assets/photo-7.jpg"><img src="assets/photo-7.jpg" alt="Афиша выставки к юбилею Софьи Губайдулиной"></button>
-<button data-full-image="assets/gubaidulina-01.png"><img src="assets/gubaidulina-01.png" alt="Зал выставки с работами, посвящёнными Софье Губайдулиной"></button>
-<button data-full-image="assets/gubaidulina-02.png"><img src="assets/gubaidulina-02.png" alt="Картины на выставке к юбилею Софьи Губайдулиной"></button>
-<button data-full-image="assets/gubaidulina-03.png"><img src="assets/gubaidulina-03.png" alt="Экспонаты и материалы о Софье Губайдулиной"></button>
-</div>
-<div class="gallery-carousel-controls"><button type="button" data-carousel-prev aria-label="Предыдущие фотографии">‹</button><span data-carousel-count aria-live="polite">1 / 4</span><button type="button" data-carousel-next aria-label="Следующие фотографии">›</button></div>
-</div><div class="event-copy"><a class="text-link" href="https://www.classicalmusicnews.ru/reports/artists-for-sofia-gubaidulina-exhibition-kazan-2026/" target="_blank" rel="noopener">Читать статью о выставке <svg class="ui-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
-<div class="article-heading" data-new-until="2026-11-26T00:00:00+03:00">
-  <div class="n">04</div>
-  <div>
-    <span class="new-badge">НОВОЕ</span>
-    <h2>Большая выставка в Гоголь АРТ</h2>
-    <span class="event-date">19–28 ноября 2026</span>
-    <p>Работы студентов и абитуриентов на одной площадке.</p>
+<!-- ШАПКА ВЫПУСКА -->
+<section class="wrap page-head">
+  <div class="issue-meta">
+    <span>Пилотный выпуск</span>
+    <span>№ 01</span>
+    <span>2026</span>
   </div>
-</div>
 
-<p class="event-copy">
-  В экспозиции представлены работы разных кафедр, в том числе нашей.
-  Мы отобрали лучшие работы студентов и абитуриентов, которые сейчас
-  занимаются на подготовительных курсах. 22 ноября прошла церемония
-  награждения студентов, чьи работы были представлены на выставке.
-</p>
+  <h1>Зарисовки<br>творческой жизни<span class="red">.</span></h1>
 
-<div class="gallery gallery-carousel" data-gallery="story-4" aria-label="Фотографии выставки в Гоголь АРТ">
-<div class="gallery-carousel-track" data-carousel-track>
-<button class="wide" data-full-image="assets/photo-11.jpg"><img src="assets/photo-11.jpg" alt="Участница выставки"></button>
-<button data-full-image="assets/photo-9.jpg"><img src="assets/photo-9.jpg" alt="Работы на выставке"></button>
-<button data-full-image="assets/photo-8.jpg"><img src="assets/photo-8.jpg" alt="Преподаватели на выставке"></button>
-</div><div class="gallery-carousel-controls"><button type="button" data-carousel-prev aria-label="Предыдущие фотографии">‹</button><span data-carousel-count aria-live="polite">1 / 3</span><button type="button" data-carousel-next aria-label="Следующие фотографии">›</button></div></div>
+  <p>
+    Первый номер «Этюда» — о событиях, людях, выставках и планах,
+    которые объединяют наше сообщество.
+  </p>
+</section>
 
-<div class="article-heading">
-  <div class="n">05</div>
-  <div>
-    <h2>Вечер набросков «БАЛЕТ»</h2>
-    <span class="event-date">27 ноября 2026</span>
-    <p>Движение, пластика и грация балета в быстрых зарисовках.</p>
+<!-- РЕАКЦИИ В НАЧАЛЕ -->
+<section class="wrap article-feedback-top" aria-label="Оценить выпуск">
+  <div class="reaction-row" data-reactions data-reaction-id="issue01">
+    <button class="reaction" data-vote="up" aria-pressed="false">
+      <span class="reaction-icon" aria-hidden="true">
+        <svg viewBox="0 0 32 32">
+          <path class="heart-shape" d="M16 27S3 19.2 3 10.8C3 4.2 11.1 1.4 16 8c4.9-6.6 13-3.8 13 2.8C29 19.2 16 27 16 27Z"/>
+        </svg>
+      </span>
+      <span>Нравится</span>
+      <b data-count="up">0</b>
+    </button>
+
+    <button class="reaction" data-vote="down" aria-pressed="false">
+      <span class="reaction-icon crack-heart" aria-hidden="true">
+        <svg viewBox="0 0 32 32">
+          <path class="heart-sad" d="M16 27S3 19.2 3 10.8C3 4.2 11.1 1.4 16 8c4.9-6.6 13-3.8 13 2.8C29 19.2 16 27 16 27Z"/>
+        </svg>
+      </span>
+      <span>Можно лучше</span>
+    </button>
   </div>
-</div>
-<p class="event-copy">Вечер начался с небольшой экскурсии по Музею сословий, а затем участники перешли к рисованию. Натурщицами стали балерины, приглашённые Гедиминасом Тарандой, российским артистом балета.</p>
-<p class="event-copy">Участники ловили движения, пластику и грацию танцовщиц, создавая быстрые зарисовки с разных ракурсов. Получилось много интересных работ, а вечер подарил участникам творческую энергию и вдохновение.</p>
-<div class="gallery gallery-carousel" data-gallery="story-5" aria-label="Фотографии вечера набросков «БАЛЕТ»">
-<div class="gallery-carousel-track" data-carousel-track>
-<button data-full-image="assets/ballet-01.jpg"><img src="assets/ballet-01.jpg" alt="Балерина на сцене во время выступления"></button>
-<button data-full-image="assets/ballet-02.jpg"><img src="assets/ballet-02.jpg" alt="Участница вечера набросков рисует балерину"></button>
-<button data-full-image="assets/ballet-03.jpg"><img src="assets/ballet-03.jpg" alt="Балерины выступают в галерее"></button>
-<button data-full-image="assets/ballet-04.jpg"><img src="assets/ballet-04.jpg" alt="Две балерины в сценических костюмах"></button>
-<button data-full-image="assets/ballet-05.jpg"><img src="assets/ballet-05.jpg" alt="Зарисовки участников вечера набросков"></button>
-<button data-full-image="assets/ballet-06.jpg"><img src="assets/ballet-06.jpg" alt="Участница делает зарисовку балерины"></button>
-</div>
-<div class="gallery-carousel-controls"><button type="button" data-carousel-prev aria-label="Предыдущие фотографии">‹</button><span data-carousel-count aria-live="polite">1 / 6</span><button type="button" data-carousel-next aria-label="Следующие фотографии">›</button></div>
-</div>
-</div></section>
-<section class="article-section" id="plans"><div class="wrap"><div class="kicker">02 / Скоро</div><h2>Какие у нас планы<span class="red">?</span></h2><p class="lead muted">Что нас ждёт и в чём уже скоро можно будет поучаствовать?</p><div class="plan-list" style="margin-top:30px">
+</section>
 
-<div class="plan glass"><div class="n">01</div><div><h3>Япония · май 2027</h3><p>Планируем творческую поездку в Японию. Сначала нас ждёт Гуанчжоу — знакомство с китайской культурой. Затем Киото, где будем вдохновляться японской архитектурой и атмосферой, а после отправимся в Нару на пленэр среди знаменитых оленей. В планах также Токио — и, конечно, шоппинг — а завершится путешествие в Камакуре мастер-классами. <span class="muted">Подробности маршрута появятся в Telegram.</span></p><a class="text-link" href="https://t.me/mhpi_hd" target="_blank">Следить за новостями <svg class="ui-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></div>
-<div class="plan glass"><div class="n">02</div><div><h3>Новые выставки</h3><p>Мы не собираемся останавливаться: впереди новые экспозиции, показы и поводы увидеть студенческие работы за пределами учебных аудиторий. Хотите выставить свою работу, помочь с монтажом или попробовать себя в организации? Приходите — место найдётся не только авторам, но и тем, кто помогает идеям становиться реальностью.</p></div></div>
-<div class="plan glass"><div class="n">03</div><div><h3>Новые проекты</h3><p>Есть идеи, которые пока только обретают форму. Будем постепенно рассказывать о них в следующих выпусках — если поддержите «Этюд», вместе сможем сделать ещё больше.</p></div></div>
-</div></div></section>
+<!-- ОТ РЕДАКЦИИ -->
+<section class="wrap article-intro">
+  <div>
+    <div class="kicker">От редакции</div>
+    <h2>Зачем нужен<br>«Этюд»?</h2>
 
+    <p class="lead">
+      Привет! Меня зовут Даниэль, я секретарь кафедры художественных
+      дисциплин. Вместе с заведующей кафедрой Раушанией Исламовной
+      Шафиковой мы создаём «Этюд» — журнал, посвящённый людям,
+      творчеству и событиям, которыми живёт наша кафедра.
+    </p>
+
+    <p>
+      Кафедра художественных дисциплин — это место, где студенты учатся
+      видеть, понимать и создавать искусство. Здесь занимаются рисунком,
+      живописью и композицией, работают над учебными и творческими
+      проектами, участвуют в выставках и пленэрах. Преподаватели не
+      только передают свои знания и опыт, но и сами развивают творческую
+      жизнь кафедры: организуют мероприятия, поддерживают инициативы
+      студентов и помогают им пробовать новое.
+    </p>
+
+    <p>
+      Но нам кажется, что всё это заслуживает большего внимания,
+      чем просто упоминание в новостях или фотографии после мероприятия.
+    </p>
+
+    <p>
+      Главная идея «Этюда» — сделать жизнь кафедры ближе и понятнее
+      каждому. Мы хотим рассказывать о том, что происходит за пределами
+      учебных аудиторий, знакомить читателей с преподавателями и
+      студентами, показывать их работы, делиться впечатлениями и
+      рассказывать о возможностях, к которым можно присоединиться.
+    </p>
+
+    <p>
+      Нам хочется, чтобы «Этюд» стал не просто журналом, который
+      открывают время от времени, а общим пространством для общения
+      и идей. Местом, где можно узнать что-то новое, найти вдохновение,
+      предложить собственный проект или просто почувствовать себя
+      частью творческого сообщества.
+    </p>
+
+    <p>
+      Ведь кафедра — это прежде всего люди, а «Этюд» — возможность
+      рассказать их истории.
+    </p>
+  </div>
+
+  <div class="intro-photos">
+    <img src="assets/sshafikova_1.jpg" alt="Раушания Исламовна Шафикова">
+    <img src="assets/tazhieva_1.jpg" alt="Даниэль">
+  </div>
+</section>
+
+<!-- СОБЫТИЯ -->
+<section class="article-section" id="events">
+  <div class="wrap">
+    <div class="kicker">01 / Хроника</div>
+    <h2>События<span class="red">.</span></h2>
+    <p class="lead muted">
+      Где мы были, что увидели и что успели создать вместе.
+    </p>
+  </div>
+
+  <div class="wrap" style="padding-top:38px">
+
+    <!-- 01 СПАРТАК -->
+    <div class="article-heading">
+      <div class="n">01</div>
+      <div>
+        <h2>Перформанс на матче «Спартака»</h2>
+        <span class="event-date">2 сентября 2026</span>
+        <p>Кто сказал, что искусству место только в мастерской?</p>
+      </div>
+    </div>
+
+    <p class="event-copy">
+      2 сентября наши студентки оказались на футбольном матче «Спартака»,
+      но не в качестве обычных зрителей. Они приняли участие в необычном
+      перформансе, объединившем спорт и творчество.
+    </p>
+
+    <p class="event-copy">
+      За организацию мероприятия взялись Павел Голубев, координатор
+      со стороны «Молодёжи Москвы», и заведующая кафедрой художественных
+      дисциплин Раушания Исламовна Шафикова. Павел наладил контакт
+      со «Спартаком», а Раушания Исламовна собрала команду студенток
+      и обеспечила творческую поддержку при подготовке.
+    </p>
+
+    <p class="event-copy">
+      Участницами стали Полина Хрушкова, Дарья Баринова, Таисия
+      Кравченко, Антонина Головина и Валерия Кирилова. Во время матча
+      девушки создавали зарисовки, стараясь поймать движение игроков,
+      эмоции болельщиков и атмосферу стадиона. А Дарья Баринова успела
+      не только поработать над рисунками, но и дать интервью в прямом эфире.
+    </p>
+
+    <p class="event-copy">
+      Получился необычный опыт, в котором нашлось место и искусству,
+      и футболу. И отличный повод выйти за пределы привычной мастерской!
+    </p>
+
+    <div class="gallery gallery-carousel" data-gallery="story-1" aria-label="Фотографии перформанса на матче">
+      <div class="gallery-carousel-track" data-carousel-track>
+        <button data-full-image="assets/spartak_1.jpg"><img src="assets/spartak_1.jpg" alt="Перформанс на матче Спартака"></button>
+        <button data-full-image="assets/spartak_2.jpg"><img src="assets/spartak_2.jpg" alt="Студентки делают зарисовки на стадионе"></button>
+        <button data-full-image="assets/spartak_3.jpg"><img src="assets/spartak_3.jpg" alt="Работа участниц перформанса"></button>
+        <button data-full-image="assets/spartak_4.jpg"><img src="assets/spartak_4.jpg" alt="Атмосфера футбольного матча"></button>
+        <button data-full-image="assets/spartak_5.jpg"><img src="assets/spartak_5.jpg" alt="Зарисовки во время матча"></button>
+        <button data-full-image="assets/spartak_6.jpeg"><img src="assets/spartak_6.jpeg" alt="Участницы мероприятия"></button>
+      </div>
+      <div class="gallery-carousel-controls">
+        <button type="button" data-carousel-prev aria-label="Предыдущие фотографии">‹</button>
+        <span data-carousel-count aria-live="polite">1 / 6</span>
+        <button type="button" data-carousel-next aria-label="Следующие фотографии">›</button>
+      </div>
+    </div>
+
+    <div class="event-copy">
+      <a class="text-link" href="https://t.me/mhpi_team/11812" target="_blank" rel="noopener">
+        Читать пост в Telegram
+        <svg class="ui-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+
+    <!-- 02 ЦАРИЦЫНО -->
+    <div class="article-heading">
+      <div class="n">02</div>
+      <div>
+        <h2>Большой пленэр в Царицыно</h2>
+        <span class="event-date">13 сентября 2026</span>
+        <p>Иногда лучшая аудитория — это целый парк.</p>
+      </div>
+    </div>
+
+    <p class="event-copy">
+      В сентябре студенты кафедры художественных дисциплин отправились
+      на большой пленэр в музей-заповедник «Царицыно». Вместо привычных
+      аудиторий — дворцовая архитектура, осенние пейзажи и множество
+      сюжетов для рисунков.
+    </p>
+
+    <p class="event-copy">
+      Организацией поездки и сбором группы занимались заведующая кафедрой
+      Раушания Исламовна Шафикова и академик, профессор кафедры
+      Игорь Геннадьевич Машков. Они помогли собрать желающих и
+      организовать совместный творческий выезд.
+    </p>
+
+    <p class="event-copy">
+      Пленэр — это не только возможность попрактиковаться в рисунке
+      и живописи, но и шанс посмотреть на привычные учебные задачи
+      под другим углом. А ещё — поработать рядом с однокурсниками
+      и преподавателями в совсем другой обстановке.
+    </p>
+
+    <p class="event-copy">
+      Кстати, такие поездки ещё будут! Если хотите присоединиться
+      к творческой группе, приходите на кафедру художественных
+      дисциплин и записывайтесь на следующие пленэры.
+    </p>
+
+    <div class="gallery gallery-carousel" data-gallery="story-2" aria-label="Фотографии пленэра в Царицыно">
+      <div class="gallery-carousel-track" data-carousel-track>
+        <button data-full-image="assets/tcaritsino_1.jpg"><img src="assets/tcaritsino_1.jpg" alt="Пленэр в Царицыно"></button>
+        <button data-full-image="assets/tcaritsino_2.jpg"><img src="assets/tcaritsino_2.jpg" alt="Студенты на пленэре"></button>
+        <button data-full-image="assets/tcaritsino_3.jpg"><img src="assets/tcaritsino_3.jpg" alt="Работа над рисунками на природе"></button>
+        <button data-full-image="assets/tcaritsino_4.jpg"><img src="assets/tcaritsino_4.jpg" alt="Архитектура Царицыно"></button>
+        <button data-full-image="assets/tcaritsino_5.jpg"><img src="assets/tcaritsino_5.jpg" alt="Зарисовки студентов"></button>
+        <button data-full-image="assets/tcaritsino_6.jpg"><img src="assets/tcaritsino_6.jpg" alt="Участники пленэра"></button>
+        <button data-full-image="assets/tcaritsino_7.jpg"><img src="assets/tcaritsino_7.jpg" alt="Пейзаж в Царицыно"></button>
+        <button data-full-image="assets/tcaritsino_8.jpg"><img src="assets/tcaritsino_8.jpg" alt="Творческая работа на пленэре"></button>
+        <button data-full-image="assets/tcaritsino_9.jpg"><img src="assets/tcaritsino_9.jpg" alt="Студенты на прогулке по парку"></button>
+      </div>
+      <div class="gallery-carousel-controls">
+        <button type="button" data-carousel-prev aria-label="Предыдущие фотографии">‹</button>
+        <span data-carousel-count aria-live="polite">1 / 9</span>
+        <button type="button" data-carousel-next aria-label="Следующие фотографии">›</button>
+      </div>
+    </div>
+
+    <div class="event-copy">
+      <a class="text-link" href="https://t.me/mhpi_hd/149" target="_blank" rel="noopener">
+        Смотреть пост в Telegram
+        <svg class="ui-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+
+    <!-- 03 ГУБАЙДУЛИНА -->
+    <div class="article-heading">
+      <div class="n">03</div>
+      <div>
+        <h2>Выставка к 95-летию Софии Губайдулиной</h2>
+        <span class="event-date">Октябрь 2026</span>
+        <p>Можно ли нарисовать музыку? Наши студентки решили проверить.</p>
+      </div>
+    </div>
+
+    <p class="event-copy">
+      К 95-летию композитора Софии Асгатовны Губайдулиной студентки
+      кафедры художественных дисциплин подготовили работы для выставки,
+      посвящённой её творчеству.
+    </p>
+
+    <p class="event-copy">
+      Возможность принять участие в проекте появилась благодаря
+      заведующей кафедрой Раушании Исламовне Шафиковой. Она договорилась
+      с Центром Софии Губайдулиной, с которым у кафедры сложились
+      хорошие отношения, и студенток пригласили представить свои
+      работы на выставке.
+    </p>
+
+    <p class="event-copy">
+      На занятиях по специальной живописи девушки слушали произведения
+      композитора и пытались передать свои впечатления с помощью цвета,
+      формы и композиции. В проекте приняли участие Маргарита Завьялова,
+      Елизавета Кожевникова, Аделя Шафикова, Софья Паукова,
+      Полина Хрушкова, Аделина Исаева, Наталья Савенко,
+      Дарья Баринова и Ксения Савельева.
+    </p>
+
+    <p class="event-copy">
+      Музыка стала отправной точкой для самых разных художественных
+      решений. Среди работ были «Рождение Фахверка» Дарьи Бариновой
+      и «Песнь солнцу» Аделины Романовой — каждая участница по-своему
+      интерпретировала услышанное.
+    </p>
+
+    <p class="event-copy">
+      Позже выставка отправилась в Казань, в Центр современной музыки
+      Софии Губайдулиной. Посетители отметили, насколько тонко
+      студенткам удалось передать музыкальные образы через живопись.
+    </p>
+
+    <p class="event-copy">
+      Здорово, когда учебная работа получает продолжение за пределами
+      института и её могут увидеть люди, для которых эта музыка тоже
+      многое значит.
+    </p>
+
+    <div class="gallery gallery-carousel" data-gallery="story-3" aria-label="Фотографии выставки Софии Губайдулиной">
+      <div class="gallery-carousel-track" data-carousel-track>
+        <button data-full-image="assets/gubaidulina_1.png"><img src="assets/gubaidulina_1.png" alt="Выставка к 95-летию Софии Губайдулиной"></button>
+        <button data-full-image="assets/gubaidulina_2.jpeg"><img src="assets/gubaidulina_2.jpeg" alt="Работы студенток на выставке"></button>
+        <button data-full-image="assets/gubaidulina_3.png"><img src="assets/gubaidulina_3.png" alt="Живописные работы по мотивам музыки"></button>
+        <button data-full-image="assets/gubaidulina_4.jpeg"><img src="assets/gubaidulina_4.jpeg" alt="Экспозиция выставки"></button>
+        <button data-full-image="assets/gubaidulina_5.jpeg"><img src="assets/gubaidulina_5.jpeg" alt="Работы студенток кафедры"></button>
+        <button data-full-image="assets/gubaidulina_6.jpeg"><img src="assets/gubaidulina_6.jpeg" alt="Картины на выставке"></button>
+        <button data-full-image="assets/gubaidulina_7.png"><img src="assets/gubaidulina_7.png" alt="Выставочная экспозиция"></button>
+      </div>
+      <div class="gallery-carousel-controls">
+        <button type="button" data-carousel-prev aria-label="Предыдущие фотографии">‹</button>
+        <span data-carousel-count aria-live="polite">1 / 7</span>
+        <button type="button" data-carousel-next aria-label="Следующие фотографии">›</button>
+      </div>
+    </div>
+
+    <div class="event-copy">
+      <a class="text-link" href="https://www.classicalmusicnews.ru/reports/artists-for-sofia-gubaidulina-exhibition-kazan-2026/" target="_blank" rel="noopener">
+        Читать статью о выставке
+        <svg class="ui-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+
+    <!-- 04 ГОГОЛЬ АРТ -->
+    <div class="article-heading" data-new-until="2026-12-05T00:00:00+03:00">
+      <div class="n">04</div>
+      <div>
+        <span class="new-badge">НОВОЕ</span>
+        <h2>Большая выставка в «Гоголь АРТ»</h2>
+        <span class="event-date">19–28 ноября 2026</span>
+        <p>Студенческие работы на одной выставочной площадке.</p>
+      </div>
+    </div>
+
+    <p class="event-copy">
+      С 19 по 28 ноября в «Гоголь АРТ» проходила выставка, объединившая
+      работы студентов разных кафедр МХПИ. За возможностью провести
+      экспозицию на этой площадке стоял Владимир Николаевич Пронин,
+      член Евразийского Художественного союза. Именно он помог наладить
+      контакт с площадкой.
+    </p>
+
+    <p class="event-copy">
+      Подготовка потребовала немало времени и участия разных людей.
+      Заведующая кафедрой Раушания Исламовна Шафикова вместе
+      с Владимиром Николаевичем Прониным и Матвеем Владимировичем
+      Железным участвовала в монтаже выставки. К работе также
+      подключились помощницы.
+    </p>
+
+    <p class="event-copy">
+      Отбором работ для экспозиции кафедры художественных дисциплин
+      занимались Светлана Михайловна Пашутина, Алла Васильевна
+      Шульженко, Татьяна Васильевна Свиркина, Лилия Рашидовна
+      Назарова и другие преподаватели. Основную экспозицию составляли
+      Ибрагим Асланович и Дарья Игоревна.
+    </p>
+
+    <p class="event-copy">
+      В результате на одной площадке встретились работы студентов
+      разных направлений МХПИ. Для авторов это возможность показать
+      свои произведения за пределами института, а для посетителей —
+      познакомиться с тем, чем живут и занимаются наши студенты.
+    </p>
+
+    <p class="event-copy">
+      За готовой экспозицией не всегда видна вся подготовка: поиск
+      площадки, отбор работ, перевозка и монтаж. Но именно из таких
+      деталей и складывается выставка, которую в итоге видит зритель.
+    </p>
+
+    <div class="gallery gallery-carousel" data-gallery="story-4" aria-label="Фотографии выставки в Гоголь АРТ">
+      <div class="gallery-carousel-track" data-carousel-track>
+        <button data-full-image="assets/gogol_1.jpg"><img src="assets/gogol_1.jpg" alt="Выставка в Гоголь АРТ"></button>
+        <button data-full-image="assets/gogol_2.jpg"><img src="assets/gogol_2.jpg" alt="Работы студентов на выставке"></button>
+        <button data-full-image="assets/gogol_3.jpg"><img src="assets/gogol_3.jpg" alt="Экспозиция МХПИ"></button>
+        <button data-full-image="assets/gogol_4.jpg"><img src="assets/gogol_4.jpg" alt="Работы студентов разных кафедр"></button>
+        <button data-full-image="assets/gogol_5.jpg"><img src="assets/gogol_5.jpg" alt="Фрагмент выставочной экспозиции"></button>
+        <button data-full-image="assets/gogol_06.jpg"><img src="assets/gogol_06.jpg" alt="Работы на выставке"></button>
+        <button data-full-image="assets/gogol_6.jpg"><img src="assets/gogol_6.jpg" alt="Посетители выставки"></button>
+        <button data-full-image="assets/gogol_7.jpg"><img src="assets/gogol_7.jpg" alt="Выставочное пространство"></button>
+        <button data-full-image="assets/gogol_8.jpg"><img src="assets/gogol_8.jpg" alt="Экспозиция студенческих работ"></button>
+        <button data-full-image="assets/gogol_9.jpg"><img src="assets/gogol_9.jpg" alt="Работы участников выставки"></button>
+        <button data-full-image="assets/gogol_10.jpg"><img src="assets/gogol_10.jpg" alt="Детали выставки"></button>
+        <button data-full-image="assets/gogol_11.jpg"><img src="assets/gogol_11.jpg" alt="Выставка МХПИ в Гоголь АРТ"></button>
+      </div>
+      <div class="gallery-carousel-controls">
+        <button type="button" data-carousel-prev aria-label="Предыдущие фотографии">‹</button>
+        <span data-carousel-count aria-live="polite">1 / 12</span>
+        <button type="button" data-carousel-next aria-label="Следующие фотографии">›</button>
+      </div>
+    </div>
+
+    <div class="event-copy">
+      <a class="text-link" href="https://t.me/mhpi_hd" target="_blank" rel="noopener">
+        Новости кафедры в Telegram
+        <svg class="ui-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+
+    <!-- 05 БАЛЕТ -->
+    <div class="article-heading">
+      <div class="n">05</div>
+      <div>
+        <h2>Вечер набросков «БАЛЕТ»</h2>
+        <span class="event-date">27 ноября 2026</span>
+        <p>Движение, пластика и грация балета в быстрых зарисовках.</p>
+      </div>
+    </div>
+
+    <p class="event-copy">
+      27 ноября в галерее Ильи Глазунова прошёл вечер набросков «БАЛЕТ».
+      Встреча началась с небольшой экскурсии по Музею сословий,
+      а после участники перешли к главному — рисованию.
+    </p>
+
+    <p class="event-copy">
+      Вечер прошёл совместно с Гедиминасом Тарандой, который помог
+      организовать участие балерин в качестве натурщиц. У студентов
+      была возможность понаблюдать за движением, пластикой и позами
+      танцовщиц и попробовать передать всё это в быстрых зарисовках.
+    </p>
+
+    <p class="event-copy">
+      К подготовке и проведению встречи подключились заведующая
+      кафедрой Раушания Исламовна Шафикова, академик и профессор
+      кафедры Игорь Геннадьевич Машков и старший преподаватель
+      Владимир Александрович Яковлев.
+    </p>
+
+    <p class="event-copy">
+      Спасибо всем студентам, которые пришли и провели этот вечер
+      вместе с нами. Надеемся, что встреча подарила вам новые
+      впечатления и вдохновение, а тем, кто пока только наблюдает
+      со стороны, захотелось однажды присоединиться.
+    </p>
+
+    <p class="event-copy">До новых встреч и новых набросков!</p>
+
+    <div class="gallery gallery-carousel" data-gallery="story-5" aria-label="Фотографии вечера набросков БАЛЕТ">
+      <div class="gallery-carousel-track" data-carousel-track>
+        <button data-full-image="assets/ballet-01.jpg"><img src="assets/ballet-01.jpg" alt="Балерина на вечере набросков"></button>
+        <button data-full-image="assets/ballet-02.jpg"><img src="assets/ballet-02.jpg" alt="Участница рисует балерину"></button>
+        <button data-full-image="assets/ballet-03.jpg"><img src="assets/ballet-03.jpg" alt="Балерины в галерее"></button>
+        <button data-full-image="assets/ballet-04.jpg"><img src="assets/ballet-04.jpg" alt="Балерины в сценических костюмах"></button>
+        <button data-full-image="assets/ballet-05.jpg"><img src="assets/ballet-05.jpg" alt="Зарисовки участников вечера"></button>
+        <button data-full-image="assets/ballet-06.jpg"><img src="assets/ballet-06.jpg" alt="Студентка делает набросок"></button>
+      </div>
+      <div class="gallery-carousel-controls">
+        <button type="button" data-carousel-prev aria-label="Предыдущие фотографии">‹</button>
+        <span data-carousel-count aria-live="polite">1 / 6</span>
+        <button type="button" data-carousel-next aria-label="Следующие фотографии">›</button>
+      </div>
+    </div>
+
+    <div class="event-copy">
+      <a class="text-link" href="https://t.me/mhpi_hd" target="_blank" rel="noopener">
+        Следить за новостями кафедры
+        <svg class="ui-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ПЛАНЫ -->
+<section class="article-section" id="plans">
+  <div class="wrap">
+    <div class="kicker">02 / Скоро</div>
+    <h2>Какие у нас планы<span class="red">?</span></h2>
+    <p class="lead muted">
+      Что нас ждёт и в чём уже скоро можно будет поучаствовать?
+    </p>
+
+    <div class="plan-list" style="margin-top:30px">
+
+      <div class="plan glass">
+        <div class="n">01</div>
+        <div>
+          <h3>Япония · май 2027</h3>
+          <p>
+            Планируем творческую поездку в Японию. Сначала нас ждёт
+            Гуанчжоу — знакомство с китайской культурой. Затем Киото,
+            где будем вдохновляться японской архитектурой и атмосферой,
+            а после отправимся в Нару на пленэр среди знаменитых оленей.
+            В планах также Токио — и, конечно, шоппинг — а завершится
+            путешествие в Камакуре мастер-классами.
+            <span class="muted">Подробности маршрута появятся в Telegram.</span>
+          </p>
+          <a class="text-link" href="https://t.me/mhpi_hd" target="_blank" rel="noopener">
+            Следить за новостями
+            <svg class="ui-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="plan glass">
+        <div class="n">02</div>
+        <div>
+          <h3>Новые выставки</h3>
+          <p>
+            Мы не собираемся останавливаться: впереди новые экспозиции,
+            показы и поводы увидеть студенческие работы за пределами
+            учебных аудиторий. Хотите выставить свою работу, помочь
+            с монтажом или попробовать себя в организации? Приходите —
+            место найдётся не только авторам, но и тем, кто помогает
+            идеям становиться реальностью.
+          </p>
+        </div>
+      </div>
+
+      <div class="plan glass">
+        <div class="n">03</div>
+        <div>
+          <h3>Новые проекты</h3>
+          <p>
+            Есть идеи, которые пока только обретают форму. Будем
+            постепенно рассказывать о них в следующих выпусках —
+            если поддержите «Этюд», вместе сможем сделать ещё больше.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ОБРАТНАЯ СВЯЗЬ -->
 <section class="wrap support-section" aria-label="Поддержать Этюд">
   <div class="support-card">
     <div class="kicker">Обратная связь</div>
     <h2>Этюд продолжается<br>благодаря вам<span class="red">.</span></h2>
-    <p>Поддержи проект, если тебе было интересно читать этот выпуск или ты хочешь, чтобы новые истории выходили дальше. Нам важно знать, что мы делаем это не зря.</p>
+
+    <p>
+      Поддержи проект, если тебе было интересно читать этот выпуск
+      или ты хочешь, чтобы новые истории выходили дальше. Нам важно
+      знать, что мы делаем это не зря.
+    </p>
+
     <div class="reaction-row" data-reactions data-reaction-id="issue01">
       <button class="reaction" data-vote="up" aria-pressed="false">
-        <span class="reaction-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path class="heart-shape" d="M16 27S3 19.2 3 10.8C3 4.2 11.1 1.4 16 8c4.9-6.6 13-3.8 13 2.8C29 19.2 16 27 16 27Z"/></svg></span>
-        <span>Нравится</span><b data-count="up">0</b>
+        <span class="reaction-icon" aria-hidden="true">
+          <svg viewBox="0 0 32 32">
+            <path class="heart-shape" d="M16 27S3 19.2 3 10.8C3 4.2 11.1 1.4 16 8c4.9-6.6 13-3.8 13 2.8C29 19.2 16 27 16 27Z"/>
+          </svg>
+        </span>
+        <span>Нравится</span>
+        <b data-count="up">0</b>
       </button>
+
       <button class="reaction" data-vote="down" aria-pressed="false">
-        <span class="reaction-icon crack-heart" aria-hidden="true"><svg viewBox="0 0 32 32"><path class="heart-sad" d="M16 27S3 19.2 3 10.8C3 4.2 11.1 1.4 16 8c4.9-6.6 13-3.8 13 2.8C29 19.2 16 27 16 27Z"/></svg></span>
+        <span class="reaction-icon crack-heart" aria-hidden="true">
+          <svg viewBox="0 0 32 32">
+            <path class="heart-sad" d="M16 27S3 19.2 3 10.8C3 4.2 11.1 1.4 16 8c4.9-6.6 13-3.8 13 2.8C29 19.2 16 27 16 27Z"/>
+          </svg>
+        </span>
         <span>Можно лучше</span>
       </button>
     </div>
-    <p class="reaction-note" data-reaction-note>Один голос на устройство — но мнение каждого важно.</p>
-    <div class="etude-joke"><span class="joke-mark">P.S.</span><span>Если ты долистал до самого низа — поздравляем, у тебя отличная выдержка. Редакция уже мысленно вручила тебе диплом «Главный листатель Этюда».</span><span class="joke-stamp">★ ЭТЮД ★</span></div>
+
+    <p class="reaction-note" data-reaction-note>
+      Один голос на устройство — но мнение каждого важно.
+    </p>
+
+    <div class="etude-joke">
+      <span class="joke-mark">P.S.</span>
+      <span>
+        Если ты долистал до самого низа — поздравляем, у тебя отличная
+        выдержка. Редакция уже мысленно вручила тебе диплом
+        «Главный листатель Этюда».
+      </span>
+      <span class="joke-stamp">★ ЭТЮД ★</span>
+    </div>
   </div>
 </section>
+
 </main>
-<footer class="site-footer"><div class="wrap footer-inner"><div><div class="footer-logo">ЭТЮД<span>.</span></div><div class="footer-note">Журнал творческой жизни МХПИ<br>Искусство · Дизайн · Люди</div></div>
-<div><div class="socials">
-<a class="social" href="https://t.me/mhpi_team" aria-label="Telegram МХПИ" target="_blank"><svg viewBox="0 0 24 24"><path d="M21.7 4.3 18.6 19c-.2 1-.8 1.2-1.6.8l-4.5-3.3-2.2 2.1c-.2.2-.4.4-.8.4l.3-4.6 8.4-7.6c.4-.3-.1-.5-.5-.2L7.3 13.2 2.8 11.8c-1-.3-1-1 .2-1.5L20.5 3.5c.8-.3 1.5.2 1.2.8z"/></svg></a>
-<a class="social" href="https://t.me/mhpi_hd" aria-label="Telegram ХД" target="_blank"><svg viewBox="0 0 24 24"><path d="M21.7 4.3 18.6 19c-.2 1-.8 1.2-1.6.8l-4.5-3.3-2.2 2.1c-.2.2-.4.4-.8.4l.3-4.6 8.4-7.6c.4-.3-.1-.5-.5-.2L7.3 13.2 2.8 11.8c-1-.3-1-1 .2-1.5L20.5 3.5c.8-.3 1.5.2 1.2.8z"/></svg></a>
-<a class="social" href="https://t.me/mhpi_gd" aria-label="Telegram ГД" target="_blank"><svg viewBox="0 0 24 24"><path d="M21.7 4.3 18.6 19c-.2 1-.8 1.2-1.6.8l-4.5-3.3-2.2 2.1c-.2.2-.4.4-.8.4l.3-4.6 8.4-7.6c.4-.3-.1-.5-.5-.2L7.3 13.2 2.8 11.8c-1-.3-1-1 .2-1.5L20.5 3.5c.8-.3 1.5.2 1.2.8z"/></svg></a>
-<a class="social" href="https://t.me/mhpi_dk" aria-label="Telegram ДК" target="_blank"><svg viewBox="0 0 24 24"><path d="M21.7 4.3 18.6 19c-.2 1-.8 1.2-1.6.8l-4.5-3.3-2.2 2.1c-.2.2-.4.4-.8.4l.3-4.6 8.4-7.6c.4-.3-.1-.5-.5-.2L7.3 13.2 2.8 11.8c-1-.3-1-1 .2-1.5L20.5 3.5c.8-.3 1.5.2 1.2.8z"/></svg></a>
-<a class="social" href="https://t.me/kafedraMiD" aria-label="Telegram МиД" target="_blank"><svg viewBox="0 0 24 24"><path d="M21.7 4.3 18.6 19c-.2 1-.8 1.2-1.6.8l-4.5-3.3-2.2 2.1c-.2.2-.4.4-.8.4l.3-4.6 8.4-7.6c.4-.3-.1-.5-.5-.2L7.3 13.2 2.8 11.8c-1-.3-1-1 .2-1.5L20.5 3.5c.8-.3 1.5.2 1.2.8z"/></svg></a>
-<a class="social" href="https://t.me/mhpi_gsed" aria-label="Telegram ГСЭД" target="_blank"><svg viewBox="0 0 24 24"><path d="M21.7 4.3 18.6 19c-.2 1-.8 1.2-1.6.8l-4.5-3.3-2.2 2.1c-.2.2-.4.4-.8.4l.3-4.6 8.4-7.6c.4-.3-.1-.5-.5-.2L7.3 13.2 2.8 11.8c-1-.3-1-1 .2-1.5L20.5 3.5c.8-.3 1.5.2 1.2.8z"/></svg></a>
-</div><div class="social-labels"><span>МХПИ</span><span>ХД</span><span>ГД</span><span>ДК</span><span>МИД</span><span>ГСЭД</span></div></div></div></footer>
-<div class="lightbox" aria-label="Просмотр фотографий"><button class="lb-close" data-lightbox-close aria-label="Закрыть">×</button><button class="lb-prev" data-lightbox-prev aria-label="Предыдущее фото"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18 9 12l6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><figure><img src="" alt="Увеличенная фотография"><figcaption data-lightbox-caption></figcaption></figure><button class="lb-next" data-lightbox-next aria-label="Следующее фото"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="lb-counter" data-lightbox-counter></div></div><script src="menu-data.js"></script><script src="script.js"></script></body></html>
+
+<!-- ПОДВАЛ -->
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <div class="footer-logo">ЭТЮД<span>.</span></div>
+      <div class="footer-note">
+        Журнал творческой жизни МХПИ<br>
+        Искусство · Дизайн · Люди
+      </div>
+    </div>
+
+    <div>
+      <div class="socials">
+        <a class="social" href="https://t.me/mhpi_team" aria-label="Telegram МХПИ" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24"><path d="M21.7 4.3 18.6 19c-.2 1-.8 1.2-1.6.8l-4.5-3.3-2.2 2.1c-.2.2-.4.4-.8.4l.3-4.6 8.4-7.6c.4-.3-.1-.5-.5-.2L7.3 13.2 2.8 11.8c-1-.3-1-1 .2-1.5L20.5 3.5c.8-.3 1.5.2 1.2.8z"/></svg>
+        </a>
+        <a class="social" href="https://t.me/mhpi_hd" aria-label="Telegram ХД" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24"><path d="M21.7 4.3 18.6 19c-.2 1-.8 1.2-1.6.8l-4.5-3.3-2.2 2.1c-.2.2-.4.4-.8.4l.3-4.6 8.4-7.6c.4-.3-.1-.5-.5-.2L7.3 13.2 2.8 11.8c-1-.3-1-1 .2-1.5L20.5 3.5c.8-.3 1.5.2 1.2.8z"/></svg>
+        </a>
+        <a class="social" href="https://t.me/mhpi_gd" aria-label="Telegram ГД" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24"><path d="M21.7 4.3 18.6 19c-.2 1-.8 1.2-1.6.8l-4.5-3.3-2.2 2.1c-.2.2-.4.4-.8.4l.3-4.6 8.4-7.6c.4-.3-.1-.5-.5-.2L7.3 13.2 2.8 11.8c-1-.3-1-1 .2-1.5L20.5 3.5c.8-.3 1.5.2 1.2.8z"/></svg>
+        </a>
+        <a class="social" href="https://t.me/mhpi_dk" aria-label="Telegram ДК" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24"><path d="M21.7 4.3 18.6 19c-.2 1-.8 1.2-1.6.8l-4.5-3.3-2.2 2.1c-.2.2-.4.4-.8.4l.3-4.6 8.4-7.6c.4-.3-.1-.5-.5-.2L7.3 13.2 2.8 11.8c-1-.3-1-1 .2-1.5L20.5 3.5c.8-.3 1.5.2 1.2.8z"/></svg>
+        </a>
+        <a class="social" href="https://t.me/kafedraMiD" aria-label="Telegram МиД" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24"><path d="M21.7 4.3 18.6 19c-.2 1-.8 1.2-1.6.8l-4.5-3.3-2.2 2.1c-.2.2-.4.4-.8.4l.3-4.6 8.4-7.6c.4-.3-.1-.5-.5-.2L7.3 13.2 2.8 11.8c-1-.3-1-1 .2-1.5L20.5 3.5c.8-.3 1.5.2 1.2.8z"/></svg>
+        </a>
+        <a class="social" href="https://t.me/mhpi_gsed" aria-label="Telegram ГСЭД" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24"><path d="M21.7 4.3 18.6 19c-.2 1-.8 1.2-1.6.8l-4.5-3.3-2.2 2.1c-.2.2-.4.4-.8.4l.3-4.6 8.4-7.6c.4-.3-.1-.5-.5-.2L7.3 13.2 2.8 11.8c-1-.3-1-1 .2-1.5L20.5 3.5c.8-.3 1.5.2 1.2.8z"/></svg>
+        </a>
+      </div>
+
+      <div class="social-labels">
+        <span>МХПИ</span>
+        <span>ХД</span>
+        <span>ГД</span>
+        <span>ДК</span>
+        <span>МИД</span>
+        <span>ГСЭД</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ПРОСМОТР ФОТО -->
+<div class="lightbox" aria-label="Просмотр фотографий">
+  <button class="lb-close" data-lightbox-close aria-label="Закрыть">×</button>
+
+  <button class="lb-prev" data-lightbox-prev aria-label="Предыдущее фото">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M15 18 9 12l6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </button>
+
+  <figure>
+    <img src="" alt="Увеличенная фотография">
+    <figcaption data-lightbox-caption></figcaption>
+  </figure>
+
+  <button class="lb-next" data-lightbox-next aria-label="Следующее фото">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="m9 18 6-6-6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </button>
+
+  <div class="lb-counter" data-lightbox-counter></div>
+</div>
+
+<script src="menu-data.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
