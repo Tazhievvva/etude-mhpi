@@ -1,25 +1,131 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#191919"><title>Сообщество — ЭТЮД</title><link rel="stylesheet" href="styles.css"></head><body>
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#191919">
+<title>Сообщество — ЭТЮД</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+/* Только сетка и расположение новых блоков сообщества.
+   Шрифты, цвета, темы, кнопки, карточки и общие элементы берутся из styles.css. */
+.community-quote{padding:clamp(20px,3vw,34px);margin:0 0 8px}
+.community-quote p{margin:0;max-width:100%;font-size:clamp(19px,2.4vw,29px);line-height:1.45;font-weight:700}
+.community-quote .red{color:var(--red)}
+.community-directions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.community-direction{min-width:0;padding:24px;display:flex;flex-direction:column}
+.community-direction .direction-number{font-size:clamp(36px,4vw,52px);line-height:1;color:var(--red);font-weight:800;letter-spacing:-.06em;margin-bottom:22px}
+.community-direction h3{margin:0 0 14px}
+.community-direction p{margin:0 0 12px}
+.community-direction .text-link{margin-top:auto;padding-top:12px}
+.community-start{margin-top:22px;padding:clamp(24px,3.5vw,36px);background:#191919;color:#F1EEE7;border-radius:22px}
+.community-start .kicker{color:#BA1818}
+.community-start h3{color:#F1EEE7;margin:10px 0}
+.community-start p{color:#F1EEE7;max-width:850px;margin:0}
+.community-contact{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center}
+.community-contact-card{padding:26px}
+.community-contact-card p{margin:10px 0 18px}
+@media(max-width:850px){
+ .community-directions{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .community-direction:last-child{grid-column:1/-1}
+}
+@media(max-width:560px){
+ .community-quote{padding:21px 19px;margin-bottom:4px}
+ .community-quote p{font-size:18px;line-height:1.5}
+ .community-directions{grid-template-columns:minmax(0,1fr);gap:12px}
+ .community-direction,.community-direction:last-child{grid-column:auto;padding:21px}
+ .community-direction .direction-number{font-size:40px;margin-bottom:16px}
+ .community-direction h3{font-size:25px}
+ .community-direction p{font-size:14px;line-height:1.6}
+ .community-start{margin-top:15px;padding:22px 20px;border-radius:18px}
+ .community-start h3{font-size:24px;line-height:1.1}
+ .community-start p{font-size:14px;line-height:1.65}
+ .community-contact{grid-template-columns:minmax(0,1fr);gap:16px}
+ .community-contact-card{padding:21px}
+}
+</style>
+</head>
+<body>
 <header class="site-header"><div class="wrap nav">
 <a class="brand" href="index.html"><img class="brand-logo brand-logo-light" src="assets/logo-black.png" alt="МХПИ"><img class="brand-logo brand-logo-dark" src="assets/logo-white.png" alt="МХПИ"><span class="brand-word">ЭТЮД<i>.</i></span></a>
 <div class="nav-actions"><button class="icon-btn" data-theme-toggle aria-label="Переключить тему">☾</button><button class="icon-btn burger" data-menu-open aria-label="Открыть меню"><span></span><span></span><span></span></button></div>
 </div></header>
 <div class="drawer-scrim"></div><nav class="drawer"><div class="drawer-top">ЭТЮД.<button class="icon-btn" data-menu-close aria-label="Закрыть меню">×</button></div>
 <a href="issues.html">Выпуски <svg class="ui-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="community.html">Сообщество <svg class="ui-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="contacts.html">Контакты <svg class="ui-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="contacts.html#editor">Написать в редакцию <svg class="ui-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a><small>МХПИ · Искусство · Дизайн · Люди</small></nav>
+
 <main>
-<section class="wrap page-head"><div class="kicker">Открытое пространство</div><h1>Сообщество<span class="red">.</span></h1><p>Здесь можно найти команду для проекта, предложить помощь, стать натурой, познакомиться с единомышленниками или предложить тему для журнала.</p><a class="button red-button" href="https://t.me/mhpi_hd" target="_blank" rel="noopener">Перейти в Telegram кафедры ХД <svg class="ui-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></section>
-<section class="section"><div class="wrap"><div class="section-top"><div><div class="kicker">Как это работает</div><h2>Правила доски<span class="red">.</span></h2></div><p>Доска объявлений нужна, чтобы участие было простым и комфортным для всех — студентов, абитуриентов и преподавателей.</p></div><div class="tiles">
-<div class="tile glass"><div class="tile-num">01</div><h3>Выбирай направление</h3><p>Присоединяйся к чату, который подходит твоему интересу или задаче.</p></div>
-<div class="tile glass"><div class="tile-num">02</div><h3>Будь на связи</h3><p>Представься, уточни детали и договорись с организаторами о времени и задачах.</p></div>
-<div class="tile glass"><div class="tile-num">03</div><h3>Уважай границы</h3><p>Общайся доброжелательно, не публикуй чужие контакты и соблюдай договорённости.</p></div>
-</div></div></section>
-<section class="section"><div class="wrap"><div class="section-top"><div><div class="kicker">Найди своё место</div><h2>Открытые чаты<span class="red">.</span></h2></div></div><div class="board-grid">
-<div class="board-card glass"><h3>Нужны помощники</h3><p>Для выставок, мероприятий, съёмок и других проектов. Можно присоединиться даже без опыта — задачи найдутся разные.</p><a href="https://t.me/+NvVG2WRpuFw3ZGU6" target="_blank" rel="noopener">Войти в чат <svg class="ui-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
-<div class="board-card glass"><h3>Нужна натура</h3><p>Объявления о поиске моделей для учебных постановок и творческих занятий.</p><span class="under-construction">◷ Ссылка появится позже</span></div>
-<div class="board-card glass"><h3>Чат по интересам</h3><p>Хотим запускать небольшие сообщества по запросу: пленэр, фотография, иллюстрация, совместные проекты и многое другое.</p><span class="under-construction">⚒ В разработке</span></div>
-<div class="board-card glass"><h3>Написать редакции</h3><p>Предложить новость или присоединиться к проектам ЭТЮД.</p><a href="https://t.me/etude_redakcia_bot" target="_blank" rel="noopener">Перейти в Telegram →</a></div>
-</div></div></section>
-<section class="section"><div class="wrap"><div class="topic-box"><div class="kicker" style="color:#ffe2e2">Открытая рубрика · Ваш голос</div><h2>Тема для обсуждения<span style="color:#191919">.</span></h2><p><b>Это обязательная открытая рубрика.</b> Студенты и абитуриенты могут предложить любую тему — не только о кафедре ХД, но и о своей профильной кафедре. Самые интересные вопросы возьмём в работу: обсудим с редакцией, подготовим материал или организуем интервью с заведующими кафедр и преподавателями.</p><a class="button" href="contacts.html#editor">Предложить свою тему <svg class="ui-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></div></section>
+<section class="wrap page-head">
+<div class="kicker">Открытое пространство</div>
+<h1>Сообщество<span class="red">.</span></h1>
+<p>Кто-то хочет делать, кто-то — участвовать, а кто-то с удовольствием совмещает и то и другое. На нашей кафедре можно реализоваться по-разному: найти команду, попробовать себя в новом деле и стать частью творческой жизни института.</p>
+</section>
+
+<section class="section">
+<div class="wrap">
+<div class="community-quote glass">
+<p>Необязательно выбирать одну роль. Можно <span class="red">помогать, участвовать и создавать</span> — в своём темпе и так, как интересно именно тебе.</p>
+</div>
+</div>
+</section>
+
+<section class="section">
+<div class="wrap">
+<div class="section-top">
+<div><div class="kicker">Найди своё направление</div><h2>Как можно<br>включиться<span class="red">?</span></h2></div>
+<p>Выбирай то, что тебе ближе. А если захочется попробовать всё сразу — мы только за.</p>
+</div>
+
+<div class="community-directions">
+<article class="community-direction board-card glass">
+<div class="direction-number">01</div>
+<h3>Чат помощников</h3>
+<p>Нам нужны люди, готовые помогать на мероприятиях кафедры и института: встречать гостей, готовить площадку, поддерживать команду во время события и многое другое.</p>
+<p>Мы также помогаем на мероприятиях, которые организует пиар. Да-да, если тебе интересен пиар, можно прикоснуться к нему через нас, попробовать себя на практике — и, возможно, однажды всё получится именно так, как ты задумал.</p>
+<a class="text-link" href="https://t.me/+NvVG2WRpuFw3ZGU6" target="_blank" rel="noopener">Вступить в чат помощников <svg class="ui-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+</article>
+
+<article class="community-direction board-card glass">
+<div class="direction-number">02</div>
+<h3>Творческая группа</h3>
+<p>Мы уже ходим вместе на разные мероприятия: классические пленэры, интересные вечера набросков и выставки, которые хочется рассматривать не спеша.</p>
+<p>Планируем развивать выставки и другие творческие выходы как внеаудиторные мероприятия кафедры. Можно приходить рисовать, смотреть, знакомиться и просто быть частью компании.</p>
+<a class="text-link" href="https://t.me/+5wVQHfyHB-00YTZi" target="_blank" rel="noopener">Присоединиться к группе <svg class="ui-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+</article>
+
+<article class="community-direction board-card glass">
+<div class="direction-number">03</div>
+<h3>Редакция ЭТЮД</h3>
+<p>Есть идея, вопрос, новость, проект или желание рассказать о своей работе? Напиши нам. В редакцию можно обратиться по самым разным поводам — мы открыты к предложениям.</p>
+<p>Для связи мы сделали специального бота. Если он вдруг окажется не таким удобным, как хотелось бы, обязательно сообщи. Мы всё поправим. Только не ругайся — редакция старается. :)</p>
+<a class="text-link" href="https://t.me/etude_redakcia_bot" target="_blank" rel="noopener">Написать в редакцию <svg class="ui-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+</article>
+</div>
+
+<div class="community-start">
+<div class="kicker">Можно начать с малого</div>
+<h3>Не нужно уметь всё заранее.</h3>
+<p>Никогда не помогал на мероприятиях? Не ходил на пленэры? Есть идея, но не знаешь, как её воплотить? Это нормально. Сообщество как раз и нужно для того, чтобы пробовать новое, знакомиться и учиться друг у друга. Можно прийти просто посмотреть — а потом найти дело, которое увлечёт.</p>
+</div>
+</div>
+</section>
+
+<section class="section">
+<div class="wrap community-contact">
+<div>
+<div class="kicker">Открыты к диалогу</div>
+<h2>Есть идея?<br>Напиши нам<span class="red">.</span></h2>
+<p>Можно присоединиться к одному из направлений, предложить собственную идею, поделиться новостью или сообщить, если что-то на сайте работает неудобно. Мы читаем сообщения и стараемся становиться лучше.</p>
+</div>
+<div class="community-contact-card board-card glass">
+<div class="kicker">Бот редакции ЭТЮД</div>
+<h3>@etude_redakcia_bot</h3>
+<p>Вопросы, предложения, новости, материалы и обратная связь — всё можно отправить сюда. Если бот окажется неудобным, расскажи нам. Мы не обидимся, обещаем.</p>
+<a class="button red-button" href="https://t.me/etude_redakcia_bot" target="_blank" rel="noopener">Открыть бота <svg class="ui-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+</div>
+</div>
+</section>
 </main>
+
 <footer class="site-footer"><div class="wrap footer-inner"><div><div class="footer-logo">ЭТЮД<span>.</span></div><div class="footer-note">Журнал творческой жизни МХПИ<br>Искусство · Дизайн · Люди</div></div>
 <div><div class="socials">
 <a class="social" href="https://t.me/mhpi_team" aria-label="Telegram МХПИ" target="_blank"><svg viewBox="0 0 24 24"><path d="M21.7 4.3 18.6 19c-.2 1-.8 1.2-1.6.8l-4.5-3.3-2.2 2.1c-.2.2-.4.4-.8.4l.3-4.6 8.4-7.6c.4-.3-.1-.5-.5-.2L7.3 13.2 2.8 11.8c-1-.3-1-1 .2-1.5L20.5 3.5c.8-.3 1.5.2 1.2.8z"/></svg></a>
@@ -29,4 +135,6 @@
 <a class="social" href="https://t.me/kafedraMiD" aria-label="Telegram МиД" target="_blank"><svg viewBox="0 0 24 24"><path d="M21.7 4.3 18.6 19c-.2 1-.8 1.2-1.6.8l-4.5-3.3-2.2 2.1c-.2.2-.4.4-.8.4l.3-4.6 8.4-7.6c.4-.3-.1-.5-.5-.2L7.3 13.2 2.8 11.8c-1-.3-1-1 .2-1.5L20.5 3.5c.8-.3 1.5.2 1.2.8z"/></svg></a>
 <a class="social" href="https://t.me/mhpi_gsed" aria-label="Telegram ГСЭД" target="_blank"><svg viewBox="0 0 24 24"><path d="M21.7 4.3 18.6 19c-.2 1-.8 1.2-1.6.8l-4.5-3.3-2.2 2.1c-.2.2-.4.4-.8.4l.3-4.6 8.4-7.6c.4-.3-.1-.5-.5-.2L7.3 13.2 2.8 11.8c-1-.3-1-1 .2-1.5L20.5 3.5c.8-.3 1.5.2 1.2.8z"/></svg></a>
 </div><div class="social-labels"><span>МХПИ</span><span>ХД</span><span>ГД</span><span>ДК</span><span>МИД</span><span>ГСЭД</span></div></div></div></footer>
-<script src="script.js"></script></body></html>
+<script src="script.js"></script>
+</body>
+</html>
